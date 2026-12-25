@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "zip_url": "https://raw.githubusercontent.com/suhuai177/xiaodao/main/TideIsle-update-1.1.0.zip",
+  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/xiaodao@main/TideIsle-update-1.1.0.zip",
+  "sha256": "b60213942dad99b26fa814c97554c2868107dfe91e0fa1e3026202d6f6e20b2d",
+  "notes": "新增公开下载页与应用内更新：右上角小齿轮 → 设置 → 检查更新；新版本可下载并自动重载。游戏本体仍可离线游玩。",
+  "apk": "TideIsle-v1.1.0.apk",
+  "released": "2026-12-25"
+}

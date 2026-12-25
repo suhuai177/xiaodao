@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0e3438" />
+    <title>潮汐小岛 · 下载</title>
+    <meta name="description" content="潮汐小岛：方块像素风竖屏钓鱼建岛治愈小游戏。Android APK 免费下载，离线可玩，支持应用内更新。" />
+    <link rel="icon" type="image/png" href="icon.png" />
+    <style type="text/css"><![CDATA[
+      @font-face {
+        font-family: "Fusion Pixel";
+        src: url("pixel.woff2") format("woff2");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+      :root {
+        --night: #0b292d;
+        --night-2: #123c40;
+        --paper: #f2e1bb;
+        --paper-light: #fbf0d8;
+        --paper-dark: #d2b789;
+        --ink: #202820;
+        --ink-soft: #49564a;
+        --muted: #776b59;
+        --teal: #2d6f69;
+        --teal-bright: #3f9386;
+        --teal-dark: #1c4a46;
+        --coral: #c85a3c;
+        --gold: #e2ac43;
+        --border: #14201f;
+        --white: #fff8e8;
+        --pixel: "Fusion Pixel", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+        --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        background-color: var(--night);
+        background-image:
+          linear-gradient(90deg, rgba(255,255,255,0.025) 2px, transparent 2px),
+          linear-gradient(0deg, rgba(255,255,255,0.025) 2px, transparent 2px);
+        background-size: 32px 32px;
+        color: var(--ink);
+        font-family: var(--sans);
+        line-height: 1.65;
+      }
+      a { color: inherit; }
+      img { image-rendering: pixelated; }
+      .shell { width: min(1120px, calc(100% - 36px)); margin: 0 auto; }
+      .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0 14px; color: var(--white); }
+      .brand { display: flex; align-items: center; gap: 10px; font-family: var(--pixel); font-size: 24px; line-height: 1; }
+      .brand img { width: 40px; height: 40px; border: 2px solid var(--border); display: block; }
+      .badge { padding: 5px 9px; border: 2px solid var(--border); background: var(--gold); color: var(--ink); font-family: var(--pixel); font-size: 12px; line-height: 1; white-space: nowrap; }
+      .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; align-items: center; gap: 48px; padding: 42px 0 58px; color: var(--white); }
+      .eyebrow { margin: 0 0 16px; color: var(--gold); font-family: var(--pixel); font-size: 14px; letter-spacing: 0.08em; }
+      h1 { margin: 0; font-family: var(--pixel); font-size: clamp(38px, 5.2vw, 64px); line-height: 1.35; letter-spacing: 0.02em; font-weight: 400; text-shadow: 4px 4px 0 rgba(3, 17, 18, 0.6); }
+      h1 span { color: #ffd46b; }
+      .lead { max-width: 520px; margin: 22px 0 0; color: #d7e4d8; font-size: 16px; line-height: 1.95; }
+      .download-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin-top: 30px; }
+      .download { display: inline-flex; align-items: center; gap: 12px; min-height: 58px; padding: 0 22px; border: 3px solid var(--border); background: var(--teal-bright); box-shadow: 6px 6px 0 rgba(3, 17, 18, 0.55); color: var(--white); font-family: var(--pixel); font-size: 18px; line-height: 1.3; text-decoration: none; }
+      .download:hover { background: #4ba295; }
+      .download:active { transform: translate(3px, 3px); box-shadow: 3px 3px 0 rgba(3, 17, 18, 0.55); }
+      .download small { display: block; color: #d9f1dd; font-size: 12px; }
+      .meta { margin: 0; color: #b9cfc4; font-size: 12px; }
+      .update-note { margin: 16px 0 0; color: #c6d8ce; font-size: 13px; line-height: 1.8; }
+      .update-note strong { color: #ffd46b; font-weight: 600; }
+      .phone-wrap { justify-self: center; width: min(100%, 340px); padding: 14px; border: 4px solid var(--border); background: var(--paper); box-shadow: 10px 10px 0 rgba(3, 17, 18, 0.55); transform: rotate(1.6deg); }
+      .phone-wrap img { display: block; width: 100%; height: auto; border: 2px solid var(--border); }
+      .phone-caption { margin: 10px 0 0; color: var(--muted); font-family: var(--pixel); font-size: 12px; letter-spacing: 0.05em; text-align: center; }
+      .release { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin: 0 0 22px; color: #d7e4d8; font-size: 13px; }
+      .release strong { color: #ffd46b; font-family: var(--pixel); font-weight: 400; }
+      .features { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding-bottom: 48px; }
+      .feature { padding: 18px 16px 16px; border: 3px solid var(--border); background: var(--paper); box-shadow: 5px 5px 0 rgba(3, 17, 18, 0.5); }
+      .num { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin-bottom: 12px; border: 2px solid var(--border); background: var(--gold); color: var(--ink); font-family: var(--pixel); font-size: 14px; }
+      .feature h3 { margin: 0 0 6px; color: var(--ink); font-family: var(--pixel); font-size: 18px; font-weight: 400; line-height: 1.4; }
+      .feature p { margin: 0; color: var(--ink-soft); font-size: 13px; line-height: 1.8; }
+      .panel { margin-bottom: 36px; padding: 28px 28px 26px; border: 3px solid var(--border); background: var(--paper-light); box-shadow: 6px 6px 0 rgba(3, 17, 18, 0.5); }
+      .panel h2 { margin: 0 0 8px; font-family: var(--pixel); font-size: 28px; font-weight: 400; line-height: 1.4; }
+      .panel-lead { margin: 0 0 22px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+      .install { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 30px; }
+      .steps { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; }
+      .steps li { display: flex; align-items: flex-start; gap: 11px; padding: 12px 14px; border: 2px solid var(--border); background: var(--paper); color: var(--ink-soft); font-size: 13px; line-height: 1.75; }
+      .step-no { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 24px; height: 24px; border: 2px solid var(--border); background: var(--paper-dark); color: var(--ink); font-family: var(--pixel); font-size: 12px; line-height: 1; }
+      .gear-title { display: flex; align-items: center; gap: 10px; }
+      .gear-title svg { width: 28px; height: 28px; flex: none; }
+      .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+      .gallery figure { margin: 0; padding: 8px; border: 2px solid var(--border); background: var(--paper); }
+      .gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
+      .gallery figcaption { margin-top: 7px; color: var(--muted); font-family: var(--pixel); font-size: 12px; text-align: center; }
+      .privacy { margin-bottom: 36px; padding: 18px 20px; border: 3px solid #a9bfa8; background: #dce7cc; color: #294d41; font-size: 13px; line-height: 1.85; }
+      .privacy strong { color: #173c37; }
+      .footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 18px; padding: 4px 0 34px; color: #9eb8b0; font-size: 12px; }
+      .footer a { color: #d3e5db; text-underline-offset: 3px; }
+      .tiny { color: #7f9a92; font-size: 11px; }
+      @media (max-width: 860px) {
+        .hero { grid-template-columns: 1fr; gap: 34px; padding-top: 30px; }
+        .phone-wrap { width: min(100%, 310px); }
+        .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .install { grid-template-columns: 1fr; gap: 18px; }
+        .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media (max-width: 520px) {
+        .shell { width: min(100% - 26px, 1120px); }
+        .topbar { padding-top: 16px; }
+        .brand { font-size: 18px; gap: 8px; }
+        .brand img { width: 34px; height: 34px; }
+        .badge { padding: 4px 7px; font-size: 10px; }
+        h1 { font-size: 38px; }
+        .lead { font-size: 14px; }
+        .download-row { align-items: flex-start; flex-direction: column; gap: 12px; }
+        .download { width: 100%; justify-content: center; }
+        .features { grid-template-columns: 1fr; }
+        .panel { padding: 20px 16px; }
+        .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+        .gallery figure { padding: 5px; }
+        .gallery figcaption { font-size: 10px; }
+        .footer { align-items: flex-start; flex-direction: column; }
+      }
+    ]]></style>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <img src="icon.png" alt="" />
+          <span>潮汐小岛</span>
+        </div>
+        <span class="badge">Android · 方块像素</span>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">TIDAL ISLE · PIXEL FISHING</p>
+          <h1>钓一潮鱼，<br /><span>建一座岛。</span></h1>
+          <p class="lead">按住水面蓄力，看准绿区收竿；把鱼获卖成金币，再慢慢换木屋、灯塔、烤鱼摊和货船码头。单手竖屏，离线可玩，打开就是海。</p>
+          <div class="download-row">
+            <a class="download" href="TideIsle-v1.1.0.apk" download="TideIsle.apk">
+              <span>下载 Android APK<small>版本 v1.1.0 · 约 1.3 MB</small></span>
+            </a>
+            <p class="meta">Android 8.0 及以上<br />无需账号 · 无需登录</p>
+          </div>
+          <p class="update-note">安装后想更新？打开游戏右上角的 <strong>齿轮</strong>，点「检查更新」。<br />发现新版会弹窗，下载完成后自动重载；纯网页更新不会动你的金币和存档。</p>
+        </div>
+
+        <div class="phone-wrap">
+          <img src="screenshot-day.png" width="780" height="1688" alt="潮汐小岛游戏截图：白天的像素小岛、码头和六座建筑" />
+          <p class="phone-caption">竖屏 · 像素 · 海上小日子</p>
+        </div>
+      </section>
+
+      <section class="release">
+        <strong>本次版本 v1.1.0</strong>
+        <span>新增公开下载页与应用内更新：右上角小齿轮 → 设置 → 检查更新；新版本可下载并自动重载。游戏本体仍可离线游玩。</span>
+      </section>
+
+      <section class="features">
+        <article class="feature">
+          <span class="num">01</span>
+          <h3>抛竿与 QTE</h3>
+          <p>按住水面蓄力，松手抛竿；指针滑进绿色判定区时点一下收竿。鱼越稀有，判定越紧。</p>
+        </article>
+        <article class="feature">
+          <span class="num">02</span>
+          <h3>六座建筑</h3>
+          <p>木屋、灯塔、烤鱼摊、货船码头、花圃、观景台。建好能收被动金币，还能多带鱼、卖更贵。</p>
+        </article>
+        <article class="feature">
+          <span class="num">03</span>
+          <h3>海风与灯光</h3>
+          <p>白天、黄昏、夜晚三种光影，方块海水、像素渔夫、合成音效和轻震动。右上角可静音。</p>
+        </article>
+        <article class="feature">
+          <span class="num">04</span>
+          <h3>离线也会继续</h3>
+          <p>关掉游戏，摆好的建筑仍会慢慢攒金币。回来时有一张归航结算，最多累计 14 小时。</p>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>安装方法</h2>
+        <p class="panel-lead">这是 Android 安装包，不是应用商店链接。下载后按系统提示允许安装即可。</p>
+        <div class="install">
+          <div>
+            <h3 class="gear-title">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#202820" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="12" cy="12" r="6.1" />
+                <circle cx="12" cy="12" r="2.5" />
+                <path d="M12 2.3v3.2M12 18.5v3.2M2.3 12h3.2M18.5 12h3.2M5.2 5.2l2.3 2.3M16.5 16.5l2.3 2.3M18.8 5.2l-2.3 2.3M7.5 16.5l-2.3 2.3" />
+              </svg>
+              <span>在应用里更新</span>
+            </h3>
+            <p class="panel-lead">只在检查更新时联网。读取更新清单，确认有新版后才下载；玩法仍然是单机离线。</p>
+          </div>
+          <ol class="steps">
+            <li><span class="step-no">1</span><span>下载 APK，点开安装。若系统提示“未知来源”，请选择允许本次安装。</span></li>
+            <li><span class="step-no">2</span><span>安装完成后打开「潮汐小岛」，第一次进入不需要登录。</span></li>
+            <li><span class="step-no">3</span><span>想更新时，点右上角的小齿轮 →「检查更新」。有新版本时选择「立即更新」。</span></li>
+            <li><span class="step-no">4</span><span>下载完成后游戏自动重新载入，金币、建筑、图鉴和成就都会保留。</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>游戏里的样子</h2>
+        <p class="panel-lead">白天、建岛面板、夜晚和 QTE。整个游戏只用 Canvas、CSS 和 Web Audio，没有外链素材。</p>
+        <div class="gallery">
+          <figure>
+            <img src="screenshot-build.png" alt="建岛面板" />
+            <figcaption>建岛</figcaption>
+          </figure>
+          <figure>
+            <img src="screenshot-codex.png" alt="鱼类图鉴" />
+            <figcaption>图鉴</figcaption>
+          </figure>
+          <figure>
+            <img src="screenshot-night.png" alt="夜晚的小岛" />
+            <figcaption>夜晚</figcaption>
+          </figure>
+          <figure>
+            <img src="screenshot-qte.png" alt="钓鱼 QTE" />
+            <figcaption>QTE</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="privacy">
+        <strong>权限与隐私</strong><br />
+        游戏本体离线。Android 清单只申请两个权限：<strong>VIBRATE</strong>（钓鱼与 QTE 的触觉反馈）和 <strong>INTERNET</strong>（检查并下载游戏更新）。没有账号、广告、统计 SDK，也没有云端存档。进度只保存在本机；卸载或清除应用数据会丢失。
+      </div>
+
+      <footer class="footer">
+        <span>潮汐小岛 v1.1.0 · 方块像素竖屏版</span>
+        <span>
+          <a href="https://github.com/suhuai177/xiaodao">下载与更新仓库</a>
+          ·
+          <a href="OFL.txt">字体许可（Fusion Pixel, SIL OFL 1.1）</a>
+        </span>
+      </footer>
+      <p class="tiny">本页由维护者生成并随仓库发布；页面不含追踪脚本。</p>
+    </div>
+  </body>
+</html>
