@@ -6,6 +6,8 @@
 - 最新 APK：`TideIsle-v<版本>.apk`
 - 应用内更新清单：`update.json`
 - 应用内更新包：`TideIsle-update-<版本>.zip`（内含一个自包含的 `index.html` 和 `version.txt`）
+- 3D 荒岛试验版：`TideIsle3D-v0.3.0.apk`（独立包名，和 2D 并存；当前没有应用内更新通道）
+- 3D 素材：只使用 CC0 的 Kenney Voxel Pack，许可随源码包保存；没有使用其他游戏的原始资源
 
 应用内检查更新地址：
 
